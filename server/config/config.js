@@ -9,7 +9,7 @@ module.exports = {
     // dialect: 'postgres',
     // sslmode: { require },
     // ssl: {},
-    url: 'postgres://REDACTED
+    url: '',
     dialect: 'postgres',
     dialectOptions: { ssl: {} },
   },
