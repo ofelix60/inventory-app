@@ -23,7 +23,7 @@ if (config.use_env_variable) {
   //   ssl: true,
   // });
   sequelize = new Sequelize(
-    'postgres://REDACTED
+    'addurlhere',
     { dialect: 'postgres', dialectOptions: { ssl: {} } }
   );
 }
