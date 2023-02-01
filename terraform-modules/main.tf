@@ -133,7 +133,7 @@ resource "aws_ecs_task_definition" "server-task-definition" {
         "environment": [
       {"name": "CLIENT_URL","value": "http://${aws_lb.client-lb.dns_name}"},
       {"name": "SECRET","value": "REDACTED"},
-      {"name": "DATABASE_URL","value": "${var.DATABASE_URL}"}
+      {"name": "DATABASE_URL","value": "postgres://REDACTED"}
     ]
   }
 ]
