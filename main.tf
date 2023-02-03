@@ -1,7 +1,7 @@
 provider "aws" {
   region     = "us-east-1"
-  access_key = "AKIAREDACTED"
-  secret_key = "REDACTED"
+  access_key = ""
+  secret_key = ""
 }
 
 resource "aws_ecs_cluster" "MyCluster" {
